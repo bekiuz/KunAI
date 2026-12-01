@@ -12,6 +12,8 @@ Kundalik vazifalarni rejalashtirish uchun brauzerda ishlaydigan shaxsiy planner.
 - Bajarilgan vazifalarni tasdiq bilan tozalash.
 - Ma’lumotlarni shu brauzer qurilmasidagi `localStorage` da saqlash.
 
+- Vazifalar uchun JSON zaxira nusxasini yuklab olish va mos nusxani tiklash.
+
 ## Ishga tushirish
 
 `index.html` faylini brauzerda oching yoki GitHub Pages orqali joylashtiring. Build vositasi va API kaliti kerak emas.
