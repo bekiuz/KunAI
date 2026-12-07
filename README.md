@@ -13,6 +13,8 @@ Kundalik vazifalarni rejalashtirish uchun brauzerda ishlaydigan shaxsiy planner.
 - Ma’lumotlarni shu brauzer qurilmasidagi `localStorage` da saqlash.
 
 - Vazifalar uchun JSON zaxira nusxasini yuklab olish va mos nusxani tiklash.
+- Vazifalar ro‘yxatini CSV formatida eksport qilish (Excel uchun UTF-8 BOM bilan).
+- CSV eksportida formula sifatida talqin qilinishi mumkin bo‘lgan kataklarni xavfsizlashtirish.
 
 ## Ishga tushirish
 
@@ -24,6 +26,6 @@ Hozircha akkaunt, server bazasi, qurilmalararo sinxronlash va AI rejalashtirish 
 
 ## Keyingi bosqich
 
-Vazifalarni eksport/import qilish, takrorlanuvchi vazifalar, haftalik ko‘rinish va xavfsiz bulut sinxronlash.
+Takrorlanuvchi vazifalar, haftalik ko‘rinish va xavfsiz bulut sinxronlash.
 
 Repo: https://github.com/bekiuz/KunAI
