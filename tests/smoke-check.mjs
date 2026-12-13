@@ -33,5 +33,5 @@ test("task text is escaped before rendering into HTML", () => {
 
 test("backup import has size and schema validation", () => {
   assert.match(html, /2\*1024\*1024/);
-  assert.match(html, /function validate\(d\)/);
+  assert.match(html, /(?:function\s+validate\s*\(|(?:const|let)\s+validate\s*=\s*\(d\)\s*=>)/);
 });
